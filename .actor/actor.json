@@ -1,0 +1,20 @@
+{
+  "actorSpecification": 1,
+  "name": "openfda-compliance-mcp",
+  "title": "openFDA Recalls, 510(k) Clearances & Adverse Events (MCP-Ready)",
+  "description": "Zero-browser regulatory intelligence Actor querying official US openFDA APIs for drug/device/food recalls, 510(k) medical device clearances, and FAERS adverse events — structured JSON + LLM Markdown summaries for AI agents & compliance teams.",
+  "version": "1.0.0",
+  "buildTag": "latest",
+  "minMemoryMbytes": 128,
+  "dockerfile": "../Dockerfile",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "readme": "../README.md",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "defaultRunOptions": {
+    "memoryMbytes": 256,
+    "timeoutSecs": 300
+  }
+}
