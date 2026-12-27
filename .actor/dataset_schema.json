@@ -1,0 +1,40 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "dataset": { "type": "string", "description": "openFDA source dataset name." },
+      "recall_number": { "type": "string", "description": "FDA recall number." },
+      "classification": { "type": "string", "description": "Recall class (Class I/II/III)." },
+      "status": { "type": "string", "description": "Recall status." },
+      "recalling_firm": { "type": "string", "description": "Recalling company." },
+      "reason_for_recall": { "type": "string", "description": "Reason for FDA recall." },
+      "k_number": { "type": "string", "description": "510(k) number." },
+      "device_name": { "type": "string", "description": "Cleared medical device name." },
+      "safetyreportid": { "type": "string", "description": "FAERS adverse event report ID." },
+      "report_date": { "type": "string", "description": "FDA report date." },
+      "markdown_summary": { "type": "string", "description": "LLM-ready Markdown summary." }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "openFDA Records Overview",
+      "transformation": {
+        "fields": ["dataset", "recall_number", "classification", "status", "recalling_firm", "report_date", "reason_for_recall"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "dataset": { "label": "Dataset", "format": "text" },
+          "recall_number": { "label": "Recall #", "format": "text" },
+          "classification": { "label": "Class", "format": "text" },
+          "status": { "label": "Status", "format": "text" },
+          "recalling_firm": { "label": "Firm", "format": "text" },
+          "report_date": { "label": "Date", "format": "text" },
+          "reason_for_recall": { "label": "Reason", "format": "text" }
+        }
+      }
+    }
+  }
+}
