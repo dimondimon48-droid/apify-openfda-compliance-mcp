@@ -1,0 +1,14 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "openFDA Compliance & Recall Output",
+  "description": "Structured US FDA recall, 510(k) device clearance, and FAERS adverse event records.",
+  "type": "object",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "openFDA Records",
+      "description": "Dataset items containing FDA drug/device/food recalls, 510(k) clearances, adverse events, and Markdown compliance summaries.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
